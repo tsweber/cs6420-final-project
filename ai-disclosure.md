@@ -1,1 +1,1 @@
-Discolose here if and how AI was used in this assignment.
+I used AI to help plan out this research assignment into completeable steps, I used it to ask questions about code and how best to understand what was best implemented in code. All code is my own. I used AI suggestions with testing and main output to better get results for this research project.
